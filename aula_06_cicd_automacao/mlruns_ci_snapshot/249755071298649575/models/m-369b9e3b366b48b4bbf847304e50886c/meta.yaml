@@ -1,0 +1,10 @@
+artifact_location: file:///home/runner/work/introducao-ciclo-de-vida-de-modelos/introducao-ciclo-de-vida-de-modelos/aula_06_cicd_automacao/mlruns_ci_snapshot/249755071298649575/models/m-369b9e3b366b48b4bbf847304e50886c/artifacts
+creation_timestamp: 1796068432473
+experiment_id: '249755071298649575'
+last_updated_timestamp: 1796068436637
+model_id: m-369b9e3b366b48b4bbf847304e50886c
+model_type: null
+name: model
+source_run_id: 334d73124a00431aa603bb0863ddfe52
+status: 2
+status_message: null

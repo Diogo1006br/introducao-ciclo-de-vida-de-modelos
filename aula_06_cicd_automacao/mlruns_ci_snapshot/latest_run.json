@@ -1,6 +1,6 @@
 {
-  "run_id": "5d5909cc30b24991be9fa0a2f4f22b20",
-  "model_uri": "models:/m-04bcc42ef3944fe285f9581183ea7dc2",
+  "run_id": "334d73124a00431aa603bb0863ddfe52",
+  "model_uri": "models:/m-369b9e3b366b48b4bbf847304e50886c",
   "test_accuracy": 0.8532608695652174,
-  "logged_at": "2026-03-28T21:47:17.545590"
+  "logged_at": "2026-11-30T19:53:56.639216"
 }

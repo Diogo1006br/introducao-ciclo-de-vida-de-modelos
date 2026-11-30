@@ -1,0 +1,14 @@
+artifact_uri: file:///home/runner/work/introducao-ciclo-de-vida-de-modelos/introducao-ciclo-de-vida-de-modelos/aula_06_cicd_automacao/mlruns_ci_snapshot/249755071298649575/334d73124a00431aa603bb0863ddfe52/artifacts
+end_time: 1796068436639
+entry_point_name: ''
+experiment_id: '249755071298649575'
+lifecycle_stage: active
+run_id: 334d73124a00431aa603bb0863ddfe52
+run_name: random_forest_training
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796068432401
+status: 3
+tags: []
+user_id: runner
