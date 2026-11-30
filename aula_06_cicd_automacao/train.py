@@ -188,6 +188,13 @@ def train_model(params=None, data_path='../data/heart_disease_uci.csv',
             sk_model=pipeline,
             name="model",
             code_paths=["preprocessing.py"],
+            # Tipos que o skops precisa saber que são confiáveis para salvar
+            skops_trusted_types=[
+                "preprocessing.CategoricalEncoder",
+                "preprocessing.FeatureEngineer",
+                "preprocessing.MissingValueImputer",
+                "sklearn.tree._tree.Tree",
+            ],
             signature=signature,
             input_example=X_train.iloc[:5]
         )

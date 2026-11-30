@@ -1,4 +1,4 @@
-artifact_location: file:///home/runner/work/introducao-ciclo-de-vida-de-modelos/introducao-ciclo-de-vida-de-modelos/aula_06_cicd_automacao/mlruns_ci/249755071298649575/models/m-d2eb7fbdfbbb4f429301667349b12f1f/artifacts
+artifact_location: file:///home/runner/work/introducao-ciclo-de-vida-de-modelos/introducao-ciclo-de-vida-de-modelos/aula_06_cicd_automacao/mlruns_ci_snapshot/249755071298649575/models/m-d2eb7fbdfbbb4f429301667349b12f1f/artifacts
 creation_timestamp: 1768508101765
 experiment_id: '249755071298649575'
 last_updated_timestamp: 1768508104405

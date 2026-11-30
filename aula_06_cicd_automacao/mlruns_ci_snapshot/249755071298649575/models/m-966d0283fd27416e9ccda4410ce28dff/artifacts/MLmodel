@@ -1,4 +1,4 @@
-artifact_path: file:///home/runner/work/introducao-ciclo-de-vida-de-modelos/introducao-ciclo-de-vida-de-modelos/aula_06_cicd_automacao/mlruns_ci/249755071298649575/models/m-966d0283fd27416e9ccda4410ce28dff/artifacts
+artifact_path: file:///home/runner/work/introducao-ciclo-de-vida-de-modelos/introducao-ciclo-de-vida-de-modelos/aula_06_cicd_automacao/mlruns_ci_snapshot/249755071298649575/models/m-966d0283fd27416e9ccda4410ce28dff/artifacts
 flavors:
   python_function:
     code: code
