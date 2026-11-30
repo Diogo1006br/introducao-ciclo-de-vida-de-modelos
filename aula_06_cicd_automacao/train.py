@@ -4,25 +4,27 @@ e loga os resultados no MLflow.
 
 """
 
-import sys
-import os
-import json
-import warnings
 import argparse
+import json
+import os
+import sys
+import warnings
 from datetime import datetime
-import pandas as pd
+
 import mlflow
+import pandas as pd
 from mlflow import sklearn as mlflow_sklearn
+from mlflow.models.signature import infer_signature
+from mlflow_utils import resolve_tracking_paths
+# Importar transformers customizados
+from preprocessing import (CategoricalEncoder, FeatureEngineer,
+                           MissingValueImputer)
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import (accuracy_score, f1_score, precision_score,
+                             recall_score)
+from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
-from mlflow.models.signature import infer_signature
-
-# Importar transformers customizados
-from preprocessing import CategoricalEncoder, FeatureEngineer, MissingValueImputer
-from mlflow_utils import resolve_tracking_paths
 
 warnings.filterwarnings('ignore')
 
