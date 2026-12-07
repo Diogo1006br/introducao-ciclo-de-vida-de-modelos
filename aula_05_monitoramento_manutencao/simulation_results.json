@@ -2,7 +2,7 @@
   {
     "request_num": 1,
     "status_code": 200,
-    "elapsed_ms": 13.01,
+    "elapsed_ms": 36.42,
     "response": {
       "predictions": [
         0
@@ -32,7 +32,7 @@
   {
     "request_num": 2,
     "status_code": 200,
-    "elapsed_ms": 9.68,
+    "elapsed_ms": 10.94,
     "response": {
       "predictions": [
         0
@@ -62,7 +62,7 @@
   {
     "request_num": 3,
     "status_code": 200,
-    "elapsed_ms": 10.98,
+    "elapsed_ms": 9.74,
     "response": {
       "predictions": [
         0
@@ -92,7 +92,7 @@
   {
     "request_num": 4,
     "status_code": 200,
-    "elapsed_ms": 11.85,
+    "elapsed_ms": 9.54,
     "response": {
       "predictions": [
         1
@@ -122,7 +122,7 @@
   {
     "request_num": 5,
     "status_code": 200,
-    "elapsed_ms": 12.31,
+    "elapsed_ms": 9.39,
     "response": {
       "predictions": [
         1
@@ -152,7 +152,7 @@
   {
     "request_num": 6,
     "status_code": 200,
-    "elapsed_ms": 13.43,
+    "elapsed_ms": 11.71,
     "response": {
       "predictions": [
         1
@@ -182,7 +182,7 @@
   {
     "request_num": 7,
     "status_code": 200,
-    "elapsed_ms": 13.96,
+    "elapsed_ms": 9.53,
     "response": {
       "predictions": [
         1
@@ -212,7 +212,7 @@
   {
     "request_num": 8,
     "status_code": 200,
-    "elapsed_ms": 14.82,
+    "elapsed_ms": 9.51,
     "response": {
       "predictions": [
         0
@@ -242,7 +242,7 @@
   {
     "request_num": 9,
     "status_code": 200,
-    "elapsed_ms": 13.77,
+    "elapsed_ms": 9.75,
     "response": {
       "predictions": [
         1
@@ -272,7 +272,7 @@
   {
     "request_num": 10,
     "status_code": 200,
-    "elapsed_ms": 14.88,
+    "elapsed_ms": 10.63,
     "response": {
       "predictions": [
         1
@@ -302,7 +302,7 @@
   {
     "request_num": 11,
     "status_code": 200,
-    "elapsed_ms": 15.13,
+    "elapsed_ms": 9.65,
     "response": {
       "predictions": [
         1
@@ -332,7 +332,7 @@
   {
     "request_num": 12,
     "status_code": 200,
-    "elapsed_ms": 11.04,
+    "elapsed_ms": 9.66,
     "response": {
       "predictions": [
         1
@@ -362,7 +362,7 @@
   {
     "request_num": 13,
     "status_code": 200,
-    "elapsed_ms": 9.45,
+    "elapsed_ms": 10.21,
     "response": {
       "predictions": [
         0
@@ -392,7 +392,7 @@
   {
     "request_num": 14,
     "status_code": 200,
-    "elapsed_ms": 10.24,
+    "elapsed_ms": 9.99,
     "response": {
       "predictions": [
         1
@@ -422,7 +422,7 @@
   {
     "request_num": 15,
     "status_code": 200,
-    "elapsed_ms": 10.88,
+    "elapsed_ms": 9.84,
     "response": {
       "predictions": [
         1
@@ -452,7 +452,7 @@
   {
     "request_num": 16,
     "status_code": 200,
-    "elapsed_ms": 12.13,
+    "elapsed_ms": 10.9,
     "response": {
       "predictions": [
         1
@@ -482,7 +482,7 @@
   {
     "request_num": 17,
     "status_code": 200,
-    "elapsed_ms": 11.59,
+    "elapsed_ms": 11.34,
     "response": {
       "predictions": [
         1
@@ -512,7 +512,7 @@
   {
     "request_num": 18,
     "status_code": 200,
-    "elapsed_ms": 9.48,
+    "elapsed_ms": 15.73,
     "response": {
       "predictions": [
         1
@@ -542,7 +542,7 @@
   {
     "request_num": 19,
     "status_code": 200,
-    "elapsed_ms": 10.8,
+    "elapsed_ms": 10.14,
     "response": {
       "predictions": [
         0
@@ -572,7 +572,7 @@
   {
     "request_num": 20,
     "status_code": 200,
-    "elapsed_ms": 11.84,
+    "elapsed_ms": 11.6,
     "response": {
       "predictions": [
         1
@@ -602,7 +602,7 @@
   {
     "request_num": 21,
     "status_code": 200,
-    "elapsed_ms": 12.24,
+    "elapsed_ms": 12.88,
     "response": {
       "predictions": [
         1
@@ -632,7 +632,7 @@
   {
     "request_num": 22,
     "status_code": 200,
-    "elapsed_ms": 11.61,
+    "elapsed_ms": 14.0,
     "response": {
       "predictions": [
         1
@@ -662,7 +662,7 @@
   {
     "request_num": 23,
     "status_code": 200,
-    "elapsed_ms": 12.93,
+    "elapsed_ms": 15.03,
     "response": {
       "predictions": [
         1
@@ -692,7 +692,7 @@
   {
     "request_num": 24,
     "status_code": 200,
-    "elapsed_ms": 14.02,
+    "elapsed_ms": 14.57,
     "response": {
       "predictions": [
         1
@@ -722,7 +722,7 @@
   {
     "request_num": 25,
     "status_code": 200,
-    "elapsed_ms": 15.03,
+    "elapsed_ms": 14.11,
     "response": {
       "predictions": [
         1
@@ -752,7 +752,7 @@
   {
     "request_num": 26,
     "status_code": 200,
-    "elapsed_ms": 14.85,
+    "elapsed_ms": 13.03,
     "response": {
       "predictions": [
         1
@@ -782,7 +782,7 @@
   {
     "request_num": 27,
     "status_code": 200,
-    "elapsed_ms": 12.89,
+    "elapsed_ms": 13.11,
     "response": {
       "predictions": [
         1
@@ -812,7 +812,7 @@
   {
     "request_num": 28,
     "status_code": 200,
-    "elapsed_ms": 13.77,
+    "elapsed_ms": 14.19,
     "response": {
       "predictions": [
         1
@@ -842,7 +842,7 @@
   {
     "request_num": 29,
     "status_code": 200,
-    "elapsed_ms": 14.42,
+    "elapsed_ms": 14.64,
     "response": {
       "predictions": [
         1
@@ -872,7 +872,7 @@
   {
     "request_num": 30,
     "status_code": 200,
-    "elapsed_ms": 15.21,
+    "elapsed_ms": 14.98,
     "response": {
       "predictions": [
         1
@@ -902,7 +902,7 @@
   {
     "request_num": 31,
     "status_code": 200,
-    "elapsed_ms": 12.26,
+    "elapsed_ms": 13.64,
     "response": {
       "predictions": [
         1
@@ -932,7 +932,7 @@
   {
     "request_num": 32,
     "status_code": 200,
-    "elapsed_ms": 7.94,
+    "elapsed_ms": 12.34,
     "response": {
       "predictions": [
         1
@@ -962,7 +962,7 @@
   {
     "request_num": 33,
     "status_code": 200,
-    "elapsed_ms": 18.3,
+    "elapsed_ms": 11.17,
     "response": {
       "predictions": [
         1
@@ -992,7 +992,7 @@
   {
     "request_num": 34,
     "status_code": 200,
-    "elapsed_ms": 17.67,
+    "elapsed_ms": 9.96,
     "response": {
       "predictions": [
         1
@@ -1022,7 +1022,7 @@
   {
     "request_num": 35,
     "status_code": 200,
-    "elapsed_ms": 15.93,
+    "elapsed_ms": 10.28,
     "response": {
       "predictions": [
         1
@@ -1052,7 +1052,7 @@
   {
     "request_num": 36,
     "status_code": 200,
-    "elapsed_ms": 16.79,
+    "elapsed_ms": 10.24,
     "response": {
       "predictions": [
         1
@@ -1082,7 +1082,7 @@
   {
     "request_num": 37,
     "status_code": 200,
-    "elapsed_ms": 16.27,
+    "elapsed_ms": 12.94,
     "response": {
       "predictions": [
         1
@@ -1112,7 +1112,7 @@
   {
     "request_num": 38,
     "status_code": 200,
-    "elapsed_ms": 17.58,
+    "elapsed_ms": 13.88,
     "response": {
       "predictions": [
         1
@@ -1142,7 +1142,7 @@
   {
     "request_num": 39,
     "status_code": 200,
-    "elapsed_ms": 16.51,
+    "elapsed_ms": 15.69,
     "response": {
       "predictions": [
         1
@@ -1172,7 +1172,7 @@
   {
     "request_num": 40,
     "status_code": 200,
-    "elapsed_ms": 17.14,
+    "elapsed_ms": 13.98,
     "response": {
       "predictions": [
         1
@@ -1202,7 +1202,7 @@
   {
     "request_num": 41,
     "status_code": 200,
-    "elapsed_ms": 17.34,
+    "elapsed_ms": 14.38,
     "response": {
       "predictions": [
         1
@@ -1232,7 +1232,7 @@
   {
     "request_num": 42,
     "status_code": 200,
-    "elapsed_ms": 13.51,
+    "elapsed_ms": 14.95,
     "response": {
       "predictions": [
         0
@@ -1262,7 +1262,7 @@
   {
     "request_num": 43,
     "status_code": 200,
-    "elapsed_ms": 13.8,
+    "elapsed_ms": 14.49,
     "response": {
       "predictions": [
         1
@@ -1292,7 +1292,7 @@
   {
     "request_num": 44,
     "status_code": 200,
-    "elapsed_ms": 31.61,
+    "elapsed_ms": 14.96,
     "response": {
       "predictions": [
         1
@@ -1322,7 +1322,7 @@
   {
     "request_num": 45,
     "status_code": 200,
-    "elapsed_ms": 11.57,
+    "elapsed_ms": 14.84,
     "response": {
       "predictions": [
         1
@@ -1352,7 +1352,7 @@
   {
     "request_num": 46,
     "status_code": 200,
-    "elapsed_ms": 12.15,
+    "elapsed_ms": 12.69,
     "response": {
       "predictions": [
         0
@@ -1382,7 +1382,7 @@
   {
     "request_num": 47,
     "status_code": 200,
-    "elapsed_ms": 15.12,
+    "elapsed_ms": 13.57,
     "response": {
       "predictions": [
         1
@@ -1412,7 +1412,7 @@
   {
     "request_num": 48,
     "status_code": 200,
-    "elapsed_ms": 14.24,
+    "elapsed_ms": 14.08,
     "response": {
       "predictions": [
         1
@@ -1442,7 +1442,7 @@
   {
     "request_num": 49,
     "status_code": 200,
-    "elapsed_ms": 15.51,
+    "elapsed_ms": 14.4,
     "response": {
       "predictions": [
         1
@@ -1472,7 +1472,7 @@
   {
     "request_num": 50,
     "status_code": 200,
-    "elapsed_ms": 13.91,
+    "elapsed_ms": 14.53,
     "response": {
       "predictions": [
         1
@@ -1502,7 +1502,7 @@
   {
     "request_num": 51,
     "status_code": 200,
-    "elapsed_ms": 12.65,
+    "elapsed_ms": 14.99,
     "response": {
       "predictions": [
         1
@@ -1532,7 +1532,7 @@
   {
     "request_num": 52,
     "status_code": 200,
-    "elapsed_ms": 10.08,
+    "elapsed_ms": 14.8,
     "response": {
       "predictions": [
         1
@@ -1562,7 +1562,7 @@
   {
     "request_num": 53,
     "status_code": 200,
-    "elapsed_ms": 11.57,
+    "elapsed_ms": 14.92,
     "response": {
       "predictions": [
         1
@@ -1592,7 +1592,7 @@
   {
     "request_num": 54,
     "status_code": 200,
-    "elapsed_ms": 11.22,
+    "elapsed_ms": 11.71,
     "response": {
       "predictions": [
         1
@@ -1622,7 +1622,7 @@
   {
     "request_num": 55,
     "status_code": 200,
-    "elapsed_ms": 12.44,
+    "elapsed_ms": 12.18,
     "response": {
       "predictions": [
         0
@@ -1652,7 +1652,7 @@
   {
     "request_num": 56,
     "status_code": 200,
-    "elapsed_ms": 12.38,
+    "elapsed_ms": 13.44,
     "response": {
       "predictions": [
         0
@@ -1682,7 +1682,7 @@
   {
     "request_num": 57,
     "status_code": 200,
-    "elapsed_ms": 15.11,
+    "elapsed_ms": 14.85,
     "response": {
       "predictions": [
         0
@@ -1712,7 +1712,7 @@
   {
     "request_num": 58,
     "status_code": 200,
-    "elapsed_ms": 13.78,
+    "elapsed_ms": 13.29,
     "response": {
       "predictions": [
         0
@@ -1742,7 +1742,7 @@
   {
     "request_num": 59,
     "status_code": 200,
-    "elapsed_ms": 14.61,
+    "elapsed_ms": 14.26,
     "response": {
       "predictions": [
         1
@@ -1772,7 +1772,7 @@
   {
     "request_num": 60,
     "status_code": 200,
-    "elapsed_ms": 16.81,
+    "elapsed_ms": 15.07,
     "response": {
       "predictions": [
         1
@@ -1802,7 +1802,7 @@
   {
     "request_num": 61,
     "status_code": 200,
-    "elapsed_ms": 16.07,
+    "elapsed_ms": 15.23,
     "response": {
       "predictions": [
         1
@@ -1832,7 +1832,7 @@
   {
     "request_num": 62,
     "status_code": 200,
-    "elapsed_ms": 15.94,
+    "elapsed_ms": 15.57,
     "response": {
       "predictions": [
         1
@@ -1862,7 +1862,7 @@
   {
     "request_num": 63,
     "status_code": 200,
-    "elapsed_ms": 16.41,
+    "elapsed_ms": 13.98,
     "response": {
       "predictions": [
         1
@@ -1892,7 +1892,7 @@
   {
     "request_num": 64,
     "status_code": 200,
-    "elapsed_ms": 14.9,
+    "elapsed_ms": 11.39,
     "response": {
       "predictions": [
         1
@@ -1922,7 +1922,7 @@
   {
     "request_num": 65,
     "status_code": 200,
-    "elapsed_ms": 15.82,
+    "elapsed_ms": 10.11,
     "response": {
       "predictions": [
         1
@@ -1952,7 +1952,7 @@
   {
     "request_num": 66,
     "status_code": 200,
-    "elapsed_ms": 17.78,
+    "elapsed_ms": 10.02,
     "response": {
       "predictions": [
         1
@@ -1982,7 +1982,7 @@
   {
     "request_num": 67,
     "status_code": 200,
-    "elapsed_ms": 18.55,
+    "elapsed_ms": 11.41,
     "response": {
       "predictions": [
         1
@@ -2012,7 +2012,7 @@
   {
     "request_num": 68,
     "status_code": 200,
-    "elapsed_ms": 15.17,
+    "elapsed_ms": 13.21,
     "response": {
       "predictions": [
         1
@@ -2042,7 +2042,7 @@
   {
     "request_num": 69,
     "status_code": 200,
-    "elapsed_ms": 16.94,
+    "elapsed_ms": 14.55,
     "response": {
       "predictions": [
         1
@@ -2072,7 +2072,7 @@
   {
     "request_num": 70,
     "status_code": 200,
-    "elapsed_ms": 17.41,
+    "elapsed_ms": 14.05,
     "response": {
       "predictions": [
         0
@@ -2102,7 +2102,7 @@
   {
     "request_num": 71,
     "status_code": 200,
-    "elapsed_ms": 14.54,
+    "elapsed_ms": 14.6,
     "response": {
       "predictions": [
         1
@@ -2132,7 +2132,7 @@
   {
     "request_num": 72,
     "status_code": 200,
-    "elapsed_ms": 11.66,
+    "elapsed_ms": 14.08,
     "response": {
       "predictions": [
         1
@@ -2162,7 +2162,7 @@
   {
     "request_num": 73,
     "status_code": 200,
-    "elapsed_ms": 9.87,
+    "elapsed_ms": 12.67,
     "response": {
       "predictions": [
         1
@@ -2192,7 +2192,7 @@
   {
     "request_num": 74,
     "status_code": 200,
-    "elapsed_ms": 11.26,
+    "elapsed_ms": 13.06,
     "response": {
       "predictions": [
         1
@@ -2222,7 +2222,7 @@
   {
     "request_num": 75,
     "status_code": 200,
-    "elapsed_ms": 13.5,
+    "elapsed_ms": 29.65,
     "response": {
       "predictions": [
         1
@@ -2252,7 +2252,7 @@
   {
     "request_num": 76,
     "status_code": 200,
-    "elapsed_ms": 14.63,
+    "elapsed_ms": 11.57,
     "response": {
       "predictions": [
         1
@@ -2282,7 +2282,7 @@
   {
     "request_num": 77,
     "status_code": 200,
-    "elapsed_ms": 14.39,
+    "elapsed_ms": 12.64,
     "response": {
       "predictions": [
         1
@@ -2312,7 +2312,7 @@
   {
     "request_num": 78,
     "status_code": 200,
-    "elapsed_ms": 15.39,
+    "elapsed_ms": 13.97,
     "response": {
       "predictions": [
         1
@@ -2342,7 +2342,7 @@
   {
     "request_num": 79,
     "status_code": 200,
-    "elapsed_ms": 15.64,
+    "elapsed_ms": 14.97,
     "response": {
       "predictions": [
         1
@@ -2372,7 +2372,7 @@
   {
     "request_num": 80,
     "status_code": 200,
-    "elapsed_ms": 14.99,
+    "elapsed_ms": 11.16,
     "response": {
       "predictions": [
         1
@@ -2402,7 +2402,7 @@
   {
     "request_num": 81,
     "status_code": 200,
-    "elapsed_ms": 16.7,
+    "elapsed_ms": 9.77,
     "response": {
       "predictions": [
         1
@@ -2432,7 +2432,7 @@
   {
     "request_num": 82,
     "status_code": 200,
-    "elapsed_ms": 16.89,
+    "elapsed_ms": 11.29,
     "response": {
       "predictions": [
         1
@@ -2462,7 +2462,7 @@
   {
     "request_num": 83,
     "status_code": 200,
-    "elapsed_ms": 14.72,
+    "elapsed_ms": 13.88,
     "response": {
       "predictions": [
         1
@@ -2492,7 +2492,7 @@
   {
     "request_num": 84,
     "status_code": 200,
-    "elapsed_ms": 16.33,
+    "elapsed_ms": 15.11,
     "response": {
       "predictions": [
         1
@@ -2522,7 +2522,7 @@
   {
     "request_num": 85,
     "status_code": 200,
-    "elapsed_ms": 15.3,
+    "elapsed_ms": 14.31,
     "response": {
       "predictions": [
         1
@@ -2552,7 +2552,7 @@
   {
     "request_num": 86,
     "status_code": 200,
-    "elapsed_ms": 13.87,
+    "elapsed_ms": 14.87,
     "response": {
       "predictions": [
         1
@@ -2582,7 +2582,7 @@
   {
     "request_num": 87,
     "status_code": 200,
-    "elapsed_ms": 14.75,
+    "elapsed_ms": 15.17,
     "response": {
       "predictions": [
         1
@@ -2612,7 +2612,7 @@
   {
     "request_num": 88,
     "status_code": 200,
-    "elapsed_ms": 15.02,
+    "elapsed_ms": 14.43,
     "response": {
       "predictions": [
         1
@@ -2642,7 +2642,7 @@
   {
     "request_num": 89,
     "status_code": 200,
-    "elapsed_ms": 14.38,
+    "elapsed_ms": 15.68,
     "response": {
       "predictions": [
         1
@@ -2672,7 +2672,7 @@
   {
     "request_num": 90,
     "status_code": 200,
-    "elapsed_ms": 9.53,
+    "elapsed_ms": 15.26,
     "response": {
       "predictions": [
         1
@@ -2702,7 +2702,7 @@
   {
     "request_num": 91,
     "status_code": 200,
-    "elapsed_ms": 10.1,
+    "elapsed_ms": 11.58,
     "response": {
       "predictions": [
         1
@@ -2732,7 +2732,7 @@
   {
     "request_num": 92,
     "status_code": 200,
-    "elapsed_ms": 11.87,
+    "elapsed_ms": 13.08,
     "response": {
       "predictions": [
         1
@@ -2762,7 +2762,7 @@
   {
     "request_num": 93,
     "status_code": 200,
-    "elapsed_ms": 13.17,
+    "elapsed_ms": 14.73,
     "response": {
       "predictions": [
         1
@@ -2792,7 +2792,7 @@
   {
     "request_num": 94,
     "status_code": 200,
-    "elapsed_ms": 13.84,
+    "elapsed_ms": 14.44,
     "response": {
       "predictions": [
         1
@@ -2822,7 +2822,7 @@
   {
     "request_num": 95,
     "status_code": 200,
-    "elapsed_ms": 16.49,
+    "elapsed_ms": 11.68,
     "response": {
       "predictions": [
         1
@@ -2852,7 +2852,7 @@
   {
     "request_num": 96,
     "status_code": 200,
-    "elapsed_ms": 13.99,
+    "elapsed_ms": 10.7,
     "response": {
       "predictions": [
         1
@@ -2882,7 +2882,7 @@
   {
     "request_num": 97,
     "status_code": 200,
-    "elapsed_ms": 14.42,
+    "elapsed_ms": 11.19,
     "response": {
       "predictions": [
         1
@@ -2912,13 +2912,13 @@
   {
     "request_num": 98,
     "status_code": 200,
-    "elapsed_ms": 15.35,
+    "elapsed_ms": 13.41,
     "response": {
       "predictions": [
         1
       ],
       "probabilities": [
-        0.6543288476756218
+        0.6533207831594928
       ]
     },
     "error": null,
@@ -2928,7 +2928,7 @@
       "sex": 1,
       "cp": 0,
       "trestbps": 128,
-      "chol": 333,
+      "chol": 332,
       "fbs": 1,
       "restecg": 1,
       "thalch": 169,
@@ -2942,7 +2942,7 @@
   {
     "request_num": 99,
     "status_code": 200,
-    "elapsed_ms": 15.62,
+    "elapsed_ms": 14.32,
     "response": {
       "predictions": [
         1
@@ -2972,7 +2972,7 @@
   {
     "request_num": 100,
     "status_code": 200,
-    "elapsed_ms": 14.46,
+    "elapsed_ms": 14.42,
     "response": {
       "predictions": [
         1
